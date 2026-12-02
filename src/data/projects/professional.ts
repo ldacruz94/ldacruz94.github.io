@@ -1,9 +1,21 @@
 export const professionalProjects = [
 	{
+		title: "Internal AI Inference Engine",
+		link: "https://www.ecolab.com/",
+		description: `
+			Designing and building an internal inference engine in Rust and Tokio that provides a single control
+			plane for both local and remote models. The engine enforces governance through kill switches that can
+			disable models on demand, and a usage sink that records model activity, with sensitive material protected
+			by the Secure Enclave on macOS machines.
+		`,
+		technologies: ['Rust', 'Tokio', 'AI/ML', 'Inference', 'Secure Enclave', 'macOS', 'Security', 'Systems Programming'],
+		type: 'Professional'
+	},
+	{
 		title: "AI-Powered Product Recommendation System",
 		link: "https://www.ecolab.com/",
 		description: `
-			Leading the development of an AI-powered product recommendation system designed to serve tens of thousands of field agents.
+			Leading the development of an AI-powered product recommendation system used by 300+ field representatives.
 			The system leverages Retrieval-Augmented Generation (RAG) and agentic engineering patterns to deliver intelligent,
 			context-aware product recommendations at scale. Built a React frontend for agent-facing workflows and integrated
 			Databricks for large-scale data processing and MLflow for experiment tracking and model lifecycle management.
