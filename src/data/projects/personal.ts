@@ -9,7 +9,7 @@ export const personalProjects = [
 			echo, type, and exit. Written with no external crates, unsafe code denied, and Clippy pedantic lints on.
 			Every line is hand-written, with AI used only as a tutor.
 		`,
-		technologies: ['Rust', 'Systems Programming', 'Unix', 'Processes', 'Linux'],
+		technologies: ['Rust', 'Systems Programming'],
 		type: 'Personal'
 	},
 	{
@@ -21,7 +21,7 @@ export const personalProjects = [
 			would handle connection management or the handshake for me, implementing the handshake and
 			record layer by hand. A small, focused learning project rather than a general-purpose TLS library.
 		`,
-		technologies: ['C++', 'TLS', 'Networking', 'Cryptography', 'Systems Programming'],
+		technologies: ['C++', 'Systems Programming', 'Networking', 'Security'],
 		type: 'Personal'
 	},
 	{
@@ -33,7 +33,7 @@ export const personalProjects = [
 			concepts hands-on — including log replication, fault tolerance, leader election, and resilience patterns.
 			Ongoing work in progress driven by a passion for understanding how systems like Kafka work under the hood.
 		`,
-		technologies: ['Java', 'Spring Boot', 'Distributed Systems', 'Event Streaming', 'Replication'],
+		technologies: ['Distributed Systems'],
 		type: 'Personal'
 	},
 	{
@@ -46,7 +46,7 @@ export const personalProjects = [
 			retrieve system information, fetch live weather data, and more — all through natural voice interaction.
 			Built with a React frontend for configuration and status display.
 		`,
-		technologies: ['Python', 'React', 'Whisper', 'Kokoro', 'Ollama', 'LangChain', 'AI/ML'],
+		technologies: ['Python', 'AI/ML', 'Agentic AI'],
 		type: 'Personal'
 	},
 	{
@@ -58,7 +58,7 @@ export const personalProjects = [
 			The project explores terminal emulation, pane/session management, and systems programming
 			while delivering a fast, cross-platform terminal experience.
 		`,
-		technologies: ['Rust', 'Tauri', 'Systems Programming', 'Terminal Emulation'],
+		technologies: ['Rust', 'Systems Programming'],
 		type: 'Personal'
 	},
 	{
@@ -69,7 +69,7 @@ export const personalProjects = [
 			Features include blog posts about learning and technology, a digital library of books I've read,
 			and a curated list of projects. Designed for performance and SEO.
 		`,
-		technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'SSG'],
+		technologies: ['TypeScript'],
 		type: 'Personal'
 	},
 	{
@@ -81,7 +81,7 @@ export const personalProjects = [
 			with syntax highlighting and side-by-side comparison views. A practical tool for developers and
 			content creators who need to analyze file changes quickly and efficiently.
 		`,
-		technologies: ['C++', 'Qt', 'File Comparison'],
+		technologies: ['C++'],
 		type: 'Personal'
 	},
 	{
@@ -93,7 +93,7 @@ export const personalProjects = [
 			handles high-throughput data ingestion, provides ordering guarantees, and enables multiple consumers
 			to process events independently. A hands-on exploration of distributed systems concepts and protocols.
 		`,
-		technologies: ['Go', 'Distributed Systems', 'Message Queue', 'Event Streaming', 'Concurrency'],
+		technologies: ['Go', 'Distributed Systems', 'Concurrency'],
 		type: 'Personal'
 	},
 	{
@@ -105,7 +105,7 @@ export const personalProjects = [
 			for querying job status and retrieving results. Designed to handle asynchronous job processing
 			and provide reliable result management. Work in progress.
 		`,
-		technologies: ['Python', 'REST API', 'Background Jobs'],
+		technologies: ['Python'],
 		type: 'Personal'
 	},
 ];

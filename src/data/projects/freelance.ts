@@ -7,7 +7,7 @@ export const freelanceProjects = [
 			Significantly improved test reliability, runtime performance, and maintainability.
 			Implemented parallel test execution and better error reporting.
 		`,
-		technologies: ['Playwright', 'Python', 'QA Automation'],
+		technologies: ['Python'],
 		type: 'Professional'
 	},
 	{
@@ -19,7 +19,7 @@ export const freelanceProjects = [
 			Implemented concurrent processing to efficiently scan hundreds of links and identify failures, enabling swift remediation
 			of broken references and ensuring application reliability.
 		`,
-		technologies: ['Python', 'Concurrent Processing', 'Web Scraping'],
+		technologies: ['Python', 'Concurrency'],
 		type: 'Professional'
 	},
 	{
@@ -31,7 +31,7 @@ export const freelanceProjects = [
 			that reduced the entire process to just 3 hours, dramatically improving efficiency and freeing
 			up resources for higher-value work.
 		`,
-		technologies: ['Python', 'Selenium', 'Tableau', 'RPA'],
+		technologies: ['Python', 'Data Engineering'],
 		type: 'Professional'
 	},
 	{
@@ -43,7 +43,7 @@ export const freelanceProjects = [
 			Implemented reusable page objects and utilities to reduce code duplication and improve test readability.
 			The framework enabled the QA team to efficiently write and maintain automated tests for critical business workflows.
 		`,
-		technologies: ['Selenium', 'Python', 'Page Object Model', 'Test Automation'],
+		technologies: ['Python'],
 		type: 'Professional'
 	},
 	{
@@ -55,7 +55,7 @@ export const freelanceProjects = [
 			the QA team to efficiently test mobile features across different devices and OS versions.
 			The framework provided reliable mobile test coverage and accelerated mobile app validation.
 		`,
-		technologies: ['Appium', 'Mobile Testing', 'Python', 'Test Automation'],
+		technologies: ['Python'],
 		type: 'Professional'
 	},
 ];

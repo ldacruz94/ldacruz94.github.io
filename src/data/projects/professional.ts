@@ -8,7 +8,7 @@ export const professionalProjects = [
 			disable models on demand, and a usage sink that records model activity, with sensitive material protected
 			by the Secure Enclave on macOS machines.
 		`,
-		technologies: ['Rust', 'Tokio', 'AI/ML', 'Inference', 'Secure Enclave', 'macOS', 'Security', 'Systems Programming'],
+		technologies: ['Rust', 'LLM Inference', 'Systems Programming', 'Security'],
 		type: 'Professional'
 	},
 	{
@@ -20,7 +20,7 @@ export const professionalProjects = [
 			context-aware product recommendations at scale. Built a React frontend for agent-facing workflows and integrated
 			Databricks for large-scale data processing and MLflow for experiment tracking and model lifecycle management.
 		`,
-		technologies: ['Python', 'RAG', 'Databricks', 'WebSockets', 'MLflow', 'Agentic Engineering', 'React', 'AI/ML', 'Distributed Systems'],
+		technologies: ['Python', 'Agentic AI', 'RAG', 'Fullstack'],
 		type: 'Professional'
 	},
 	{
@@ -32,7 +32,7 @@ export const professionalProjects = [
             Also, developed a Blazor-based dashboard for visualizing pest detection data and device status.
             Added unit and integration tests to ensure system reliability and performance.
 		`,
-		technologies: ['C#', '.NET Core', 'Azure', 'REST API', 'Microservices', 'Blazor', 'Distributed Systems'],
+		technologies: ['Distributed Systems', 'Cloud Infrastructure', 'Fullstack'],
 		type: 'Professional'
 	},
 	{
@@ -43,7 +43,7 @@ export const professionalProjects = [
             The application standardized reporting across the organization and significantly improved customer engagement.
             Built with modern web technologies and integrated with backend analytics services for real-time data visualization.
 		`,
-		technologies: ['Angular', 'TypeScript', 'C#', '.NET', 'Snowflake', 'Azure SQL', 'Redis', 'CI/CD'],
+		technologies: ['TypeScript', 'Fullstack', 'Cloud Infrastructure'],
 		type: 'Professional'
 	},
     {
@@ -54,7 +54,7 @@ export const professionalProjects = [
             Implemented asynchronous processing using Azure Functions and Service Bus for improved scalability and reliability.
             Reduced notification processing time by 70% and enhanced system maintainability.
         `,
-        technologies: ['C#', '.NET Core', 'Azure Functions', 'Service Bus', 'Distributed Systems'],
+        technologies: ['Distributed Systems', 'Cloud Infrastructure'],
         type: 'Professional'
     },
     {
@@ -66,7 +66,7 @@ export const professionalProjects = [
             Implemented monitoring solutions to track system performance and identify bottlenecks.
             Enhanced system reliability and reduced downtime through proactive monitoring.
         `,
-        technologies: ['C#', '.NET Core', 'AppDynamics', 'Application Insights', 'Distributed Systems'],
+        technologies: ['Distributed Systems', 'Cloud Infrastructure'],
         type: 'Professional'
     },
     {
@@ -78,7 +78,7 @@ export const professionalProjects = [
             reducing build times for developers by up to ~90%.
             Improved developer productivity and streamlined the CI/CD pipeline.
         `,
-        technologies: ['Python', 'FastAPI', 'Docker', 'Blob Storage'],
+        technologies: ['Python', 'Cloud Infrastructure'],
         type: 'Professional'
     },
     {
@@ -92,7 +92,7 @@ export const professionalProjects = [
             work enabled multiple teams to develop and deploy independently while maintaining shared
             UI components across applications.
         `,
-        technologies: ['Terraform', 'CI/CD', 'Azure', 'Azure Blob Storage', 'CDN', 'Microfrontends'],
+        technologies: ['Cloud Infrastructure'],
         type: 'Professional'
     },
     {
@@ -107,7 +107,7 @@ export const professionalProjects = [
             These early-stage experiments explored how AI could streamline engineering workflows and enhance
             developer productivity.
         `,
-        technologies: ['Python', 'AI/ML', 'LLMs'],
+        technologies: ['Python', 'Agentic AI'],
         type: 'Professional'
     },
     {
@@ -120,7 +120,7 @@ export const professionalProjects = [
             best practices for security, scalability, and cost optimization. Automated infrastructure deployment
             and enabled reliable, consistent infrastructure management across teams.
         `,
-        technologies: ['Terraform', 'AWS', 'CI/CD'],
+        technologies: ['Cloud Infrastructure'],
         type: 'Professional'
     },
     {
@@ -133,7 +133,7 @@ export const professionalProjects = [
             reliable data flow. Optimized pipeline performance and maintained data quality standards across the
             enterprise data platform.
         `,
-        technologies: ['Azure Data Factory', 'ETL', 'Azure SQL'],
+        technologies: ['Data Engineering'],
         type: 'Professional'
     },
     {
@@ -145,7 +145,7 @@ export const professionalProjects = [
             improved performance, and reduced processing time. Coordinated cross-functional teams to migrate workloads
             and established best practices for leveraging Databricks' distributed computing capabilities.
         `,
-        technologies: ['Python', 'Databricks', 'Apache Spark', 'ETL', 'Distributed Systems'],
+        technologies: ['Python', 'Data Engineering', 'Distributed Systems'],
         type: 'Professional'
     },
     {
@@ -158,7 +158,7 @@ export const professionalProjects = [
             enabling timely billing operations. Implemented comprehensive error handling, retry logic, and monitoring for
             reliable invoice generation and delivery.
         `,
-        technologies: ['Java', 'Spring Batch', 'Multithreading', 'SQL'],
+        technologies: ['Concurrency'],
         type: 'Professional'
     },
     {
@@ -170,7 +170,7 @@ export const professionalProjects = [
             interface and Spring Boot with RESTful APIs for robust backend services. Collaborated with product and design teams to deliver an
             improved experience that enhanced partner engagement and operational efficiency at scale.
         `,
-        technologies: ['React', 'TypeScript', 'Spring Boot', 'Java', 'MySQL'],
+        technologies: ['TypeScript', 'Fullstack'],
         type: 'Professional'
     },
     {
@@ -182,7 +182,7 @@ export const professionalProjects = [
             and development practices. Automated the assessment of engineering maturity across teams, identifying improvement areas and
             tracking progress. Enabled leadership with actionable insights and data-driven decision making for engineering excellence.
         `,
-        technologies: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'DevSecOps'],
+        technologies: ['Python', 'TypeScript', 'Fullstack'],
         type: 'Professional'
     }
 ];
