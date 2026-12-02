@@ -1,5 +1,18 @@
 export const personalProjects = [
 	{
+		title: "Shell - Unix Shell in Rust",
+		link: "https://github.com/ldacruz94/shell",
+		description: `
+			Building a Unix shell from scratch in Rust to sharpen my systems programming skills. The shell runs a
+			read-eval loop, resolves commands through PATH, and spawns external processes, mapping exit codes and
+			signals to bash-compatible statuses. It includes builtins such as cd (with ~ expansion and cd -), pwd,
+			echo, type, and exit. Written with no external crates, unsafe code denied, and Clippy pedantic lints on.
+			Every line is hand-written, with AI used only as a tutor.
+		`,
+		technologies: ['Rust', 'Systems Programming', 'Unix', 'Processes', 'Linux'],
+		type: 'Personal'
+	},
+	{
 		title: "Tlsock - TLS Client/Server From Scratch",
 		link: "https://github.com/ldacruz94/tlsock",
 		description: `
